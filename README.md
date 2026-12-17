@@ -77,7 +77,7 @@ Gas-Monitoring-Using-ESP32/
 ## Diagram Rangkaian & Pemetaan Pin
 
 ### Skematik Rangkaian
-![Diagram Rangkaian Sistem Deteksi Gas ESP32](docs/images/skematik-rangkaian.jpg)
+![Diagram Rangkaian Sistem Deteksi Gas ESP32](docs/images/skematik-rangkaian.jpeg)
 
 ### Tabel Pemetaan Pin (Pinout)
 | Komponen | Pin Komponen | Pin ESP32 | Keterangan |
@@ -169,4 +169,4 @@ SET_BAHAYA:2400
 
 ## Dokumentasi Perangkat Keras
 
-> *[Tambahkan foto perangkat keras yang telah dirakit di sini, misalnya simpan sebagai `docs/images/foto-perangkat-keras.jpg` lalu tampilkan dengan `![Foto Perangkat Keras Terakit](docs/images/foto-perangkat-keras.jpg)`]*
+![Rangkaian Fisik Sistem Monitoring](status_aman.jpeg)
